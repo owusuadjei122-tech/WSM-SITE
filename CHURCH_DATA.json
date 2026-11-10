@@ -1,0 +1,392 @@
+{
+  "church": {
+    "name": "Well Of Salvation Ministries",
+    "abbreviation": "WSM",
+    "tagline": "Where the stream of Jesus flows",
+    "slogan": "Living the Gospel"
+  },
+  "location": {
+    "address": "Abesim, Sunyani, Ghana",
+    "phone": "0542068078",
+    "email": "wellofsalvation@gmail.com",
+    "contactHandle": "wellofsalvationministries"
+  },
+  "vision": {
+    "title": "Vision",
+    "content": "At Well of Salvation Ministries, our vision is to reflect the image of God in our generation by fostering discipleship and mentorship. We aim to nurture individuals in their spiritual growth, helping them embody the character and values of God in their daily lives."
+  },
+  "mission": {
+    "title": "Mission",
+    "content": "Our mission is to win souls at all costs, by every member, and through all possible means. We are dedicated to ensuring they are firmly established in the faith and fully equipped to live out their God-given purpose."
+  },
+  "leadership": [
+    {
+      "name": "Bishop Collins Nyarko",
+      "title": "General Overseer, Chairman of the Apostolic Council, Presiding Bishop",
+      "yearsInMinistry": "about two decades",
+      "calling": "Prophet",
+      "biography": "Bishop Collins Nyarko has been in ministry for about two decades. He is a prophet by calling, and currently the General Overseer, Chairman of the Apostolic Council, and presiding bishop of Well of Salvation Ministries. As a prophet of God, he has an unusual caring and selfless spirit which is a great source of inspiration to many and with his meticulous approach to the things of God, he has inspired many who encounter him to pursue God and discover their self-worth. His strength lies in his personal devotion to Christ, his humility, and the discipline to not act until he has heard from the Holy Spirit. His prophetic ministry has liberated many souls from demonic bondages and oppression, and many have seen breakthroughs in their marriage, family, education, career, and financial life. He also runs a charity foundation, THE MEANING OF LOVE-CHARITY FOUNDATION, a God-given mandate to provide for the needy and less privileged",
+      "books": [
+        "CORRECTING THE ERRORS IN A BELIEVER'S LIFE",
+        "BASIC RULES FOR A VICTORIOUS CHRISTIAN LIFE",
+        "A TRIUMPHANT WALK WITH GOD",
+        "A PATH TO A BLISSFUL MARRIAGE",
+        "HOLDING THE DEVIL BY THE TAIL"
+      ],
+      "charityFoundation": "THE MEANING OF LOVE-CHARITY FOUNDATION"
+    }
+  ],
+  "services": [
+    {
+      "day": "Sunday",
+      "times": ["9:00 AM", "10:30 AM"]
+    },
+    {
+      "day": "Tuesday",
+      "time": "5:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "7:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "5:00 PM"
+    }
+  ],
+  "serviceTimes": {
+    "primary": "SUNDAY, 9 + 10:30 AM",
+    "alternateWednesday": "WEDNESDAY, 7PM",
+    "alternateSchedule": "SUNDAY AT 7AM AND TUESDAY AT 5PM & FRIDAY AT 5PM",
+    "format": "Online or in-person"
+  },
+  "beliefs": {
+    "title": "Declaration of faith",
+    "doctrines": [
+      {
+        "number": 1,
+        "title": "THE BIBLE AND ITS AUTHORITY",
+        "content": "We believe in the scriptures of the Old and New Testaments as verbally inspired by God and inerrant in the original writing and that they are supreme and final authority in life and faith."
+      },
+      {
+        "number": 2,
+        "title": "THE ETERNAL GODHEAD",
+        "content": "We believe in one God, eternally existing in Three Person: The Father, The Son, and The Holy Spirit.."
+      },
+      {
+        "number": 3,
+        "title": "MAN'S DEPRAVED NATURE",
+        "content": "We believe that man was created in the image of God, and that through sin man incurred both spiritual and physical death. Consequently, man is totally depraved, and subject to eternal punishment, and need repentance and regeneration through the new birth."
+      },
+      {
+        "number": 4,
+        "title": "THE LIFE AND MINISTRY OF JESUS CHRIST",
+        "parts": [
+          {
+            "label": "a",
+            "content": "We believe that Jesus Christ is the eternal Son of God, and begotten of the Holy Spirit, and born by the Virgin Mary; and that He is true God and true man, and that He led sinless life"
+          },
+          {
+            "label": "b",
+            "content": "We believe that the Lord Jesus Christ, as a substitutionary sacrifice, died for our sins on the cross to fulfill scriptures, and that everyone who believes in Him is justified on the ground of his shed Blood.."
+          },
+          {
+            "label": "c",
+            "content": "We believe in the resurrection of the crucified body of our Lord Jesus Christ, that He ascended into Heaven, and that He is exalted at the right hand of God, and that at present He is our High Priest and Advocate in Heaven, and that He shall personally return to this earth in power and glory."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "SALVATION FOR SINNERS",
+        "content": "We believe that by the grace of God, all who in repentance and faith believe in and confesses the Lord Jesus Christ, are born again by the Holy Spirit and thereby become children of God."
+      },
+      {
+        "number": 6,
+        "title": "THE HOLY SPIRIT (BAPTISM AND GIFTS)",
+        "parts": [
+          {
+            "label": "a",
+            "content": "We believe in the personality of the Holy Spirit and the baptism of the Holy Spirit for believers after salvation, with speaking in tongues as the initial evidence."
+          },
+          {
+            "label": "b",
+            "content": "We also believe in the gifts of the Holy Spirit and their manifestations."
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "WATER BAPTISM",
+        "parts": [
+          {
+            "label": "a",
+            "content": "We believe in water baptism by immersion in the name of the Father, the Son, and Holy Spirit."
+          },
+          {
+            "label": "b",
+            "content": "We believe in the dedication of infants until they are of age."
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "DIVINE HEALING",
+        "content": "We believe in divine healing which is the right of every born-again believer, and that healing of sicknesses and diseases is provided for God's people in the atonement of Christ Jesus. We are not opposers to soliciting the help of qualified medical practitioners.."
+      },
+      {
+        "number": 9,
+        "title": "THE CHRISTIAN CHURCH",
+        "content": "We believe in the Universal Church of Christ.."
+      },
+      {
+        "number": 10,
+        "title": "TITHES AND OFFERING",
+        "content": "We believe in Tithing, giving of Offerings and Donations.."
+      },
+      {
+        "number": 11,
+        "title": "THE LORD'S SUPPER (HOLY COMMUNION)",
+        "content": "We believe in the Lord's Supper."
+      },
+      {
+        "number": 12,
+        "title": "THE SECOND COMING OF CHRIST",
+        "parts": [
+          {
+            "label": "a",
+            "content": "We believe in the second coming of Our Lord Jesus Christ, which includes the rapture of the saints, followed by the visible return of Christ with His saints to rule on earth for a thousand years."
+          },
+          {
+            "label": "b",
+            "content": "We believe in the bodily resurrection of the just to everlasting life and the unjust to everlasting damnation.."
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "title": "MARRIAGE",
+        "content": "We believe in the institution of marriage as ordained by God."
+      }
+    ]
+  },
+  "givingOptions": [
+    {
+      "id": 1,
+      "title": "Give Online",
+      "description": "Simple and secure. Give a single gift, or schedule recurring giving using your checking account, debit, or credit card."
+    },
+    {
+      "id": 2,
+      "title": "Give By Mail",
+      "description": "Make checks payable to:",
+      "churchName": "WSM CHURCH",
+      "mailingAddress": "OAKS CHURCH777 S-I35E, Bldg. 4Red Oak, TX 75154",
+      "notes": "Include your name and address on your check or envelope so that donation credit may be provided for tax purposes."
+    },
+    {
+      "id": 3,
+      "title": "Give By Momo",
+      "description": "Text the word GIVE followed by dollar amount to (972) 217-4911. (I.e. GIVE 100).",
+      "additionalInfo": "For more information on other ways to give, including asset contributions and bank transfers, contact us at wellofsalvation@gmail.com"
+    }
+  ],
+  "givingClosing": {
+    "message": "We Believe God Will Provide What We Need, And Pour Out Blessings That We Can't Contain.",
+    "scripture": "LUKE 6:38"
+  },
+  "sermons": [
+    {
+      "id": 1,
+      "videoId": "q3U0CkuDsi4",
+      "url": "https://youtu.be/q3U0CkuDsi4",
+      "title": "Emulating the Wisdom of Scissors Part 1"
+    },
+    {
+      "id": 2,
+      "videoId": "NFKqEVWP-ic",
+      "url": "https://www.youtube.com/watch?v=NFKqEVWP-ic&t=337s",
+      "title": "Your Gratitude Is Your Elevator To Higher Altitude."
+    },
+    {
+      "id": 3,
+      "videoId": "ZseKSvTDrIE",
+      "url": "https://www.youtube.com/watch?v=ZseKSvTDrIE",
+      "title": "LESSONS FROM ABRAHAM-- PATIENCE."
+    },
+    {
+      "id": 4,
+      "videoId": "Z4uDbz24E_Y",
+      "url": "https://www.youtube.com/watch?v=ZseKSvTDrIE&t=20s",
+      "title": "Know the value of God's word."
+    },
+    {
+      "id": 5,
+      "videoId": "JxbGnwPb-NE",
+      "url": "https://www.youtube.com/watch?v=JxbGnwPb-NE",
+      "title": "How To Demonstrate Your Love For God."
+    },
+    {
+      "id": 6,
+      "videoId": "bz20DW_Kra8",
+      "url": "https://www.youtube.com/watch?v=bz20DW_Kra8",
+      "title": "How To Create Your Miracle."
+    },
+    {
+      "id": 7,
+      "videoId": "nzn36rcVx5U",
+      "url": "https://www.youtube.com/watch?v=nzn36rcVx5U",
+      "title": "How To Overcome Sin."
+    },
+    {
+      "id": 8,
+      "videoId": "WlIn7T1WtG4",
+      "url": "https://www.youtube.com/watch?v=WlIn7T1WtG4",
+      "title": "Effects Of Sin On A Believer - Part 1"
+    },
+    {
+      "id": 9,
+      "videoId": "mgbAVvx77Rg",
+      "url": "https://www.youtube.com/watch?v=mgbAVvx77Rg&t=2s",
+      "title": "Effects Of Sin On A Believer - Part 2."
+    },
+    {
+      "id": 10,
+      "videoId": "2nKDA4QLrTo",
+      "url": "https://www.youtube.com/watch?v=2nKDA4QLrTo",
+      "title": "The Secret To Fruitfulness And Multiplication."
+    }
+  ],
+  "youtube": {
+    "channelId": "UCJRmWU9hLygkGDw_CVJVc1Q",
+    "channelUrl": "https://www.youtube.com/@bishopcollinsnyarko/videos",
+    "displayText": "@bishopcollinsnyarko"
+  },
+  "socialMedia": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@bishopcollinsnyarko/videos",
+      "displayText": "YouTube"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://web.facebook.com/wellofsalvationministries",
+      "displayText": "Facebook",
+      "note": "Spelling as in original code: 'ministiries'"
+    }
+  ],
+  "navigation": {
+    "menuItems": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "About",
+        "href": "/about"
+      },
+      {
+        "name": "Give",
+        "href": "/give"
+      },
+      {
+        "name": "Sermons",
+        "href": "/sermons"
+      },
+      {
+        "name": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "pages": [
+      {
+        "name": "Home",
+        "route": "/"
+      },
+      {
+        "name": "About",
+        "route": "/about"
+      },
+      {
+        "name": "Our Beliefs",
+        "route": "/belief"
+      },
+      {
+        "name": "Give",
+        "route": "/give"
+      },
+      {
+        "name": "Our Pastor",
+        "route": "/ourPastor"
+      },
+      {
+        "name": "Sermons",
+        "route": "/sermons"
+      },
+      {
+        "name": "Contact",
+        "route": "/contact"
+      }
+    ]
+  },
+  "contact": {
+    "form": {
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "placeholder": "Enter Name",
+          "required": true
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "placeholder": "Enter Email",
+          "required": true
+        },
+        {
+          "name": "message",
+          "type": "textarea",
+          "placeholder": "Enter Message",
+          "required": true,
+          "rows": 4
+        }
+      ],
+      "submitButtonLabel": "Submit"
+    },
+    "phone": "0542068078",
+    "email": "wellofsalvation@gmail.com",
+    "address": "Abesim, Sunyani, Ghana"
+  },
+  "announcements": [
+    {
+      "title": "A New Chapter in Faith",
+      "content": "We are excited to announce the upcoming launch of our new church ministry space. A place to worship, connect, and grow together in faith. Join us as we prepare to open the doors to a community centered on love, hope, and grace."
+    }
+  ],
+  "cta": [
+    {
+      "location": "Hero section",
+      "buttons": [
+        "WATCH LIVE",
+        "LIBRARY"
+      ]
+    },
+    {
+      "location": "Message section",
+      "text": "Watch the latest Sunday message!",
+      "buttonLabel": "Youtube"
+    }
+  ],
+  "assets": {
+    "images": [
+      "/wsm_logo.jpg",
+      "/pstpul.svg",
+      "/pstMic.svg",
+      "/womenDan.svg",
+      "/ourPstpic.jpeg",
+      "/about-button-image.jpg"
+    ],
+    "video": "video.mp4"
+  }
+}
