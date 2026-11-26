@@ -5,6 +5,7 @@ import { rawChurchData, churchData } from '../data';
 
 const Navbar: React.FC = () => {
   const location = useLocation();
+  const isHomePage = location.pathname === '/';
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const isActive = (path: string) => location.pathname === path;
@@ -37,43 +38,40 @@ const Navbar: React.FC = () => {
   ];
 
   const links = [...baseLinks];
+  const homeLinks = [
+    { label: 'Home', path: '/' },
+    { label: 'About', path: '/about' },
+    { label: 'Give', path: '/give' },
+    { label: 'Sermon', path: '/sermons' },
+    { label: 'Services', path: '/services' },
+    { label: 'Contact', path: '/contact' },
+    { label: 'Leadership', path: '/leadership' },
+  ];
   requiredLinks.forEach((required) => {
     if (!links.some((link) => link.path === required.path)) {
       links.push(required);
     }
   });
+  const headerLinks = location.pathname === '/' ? homeLinks : links;
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 pointer-events-none">
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
-        {/* Pill navbar (pointer-events-auto so only the pill is interactive) */}
-        <div className={`pointer-events-auto mx-auto mt-4 max-w-[1200px] rounded-full border flex items-center justify-between px-6 py-3 transition-all duration-500 ${
-          scrolled
-            ? 'bg-white/70 border-slate-200/70 shadow-[0_14px_34px_rgba(15,23,42,0.18)] backdrop-blur-xl'
-            : 'bg-white border-slate-200 shadow-[0_10px_28px_rgba(15,23,42,0.12)]'
-        }`}>
-          {/* Left: brand */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <img
-              src="/assets/images/logo.jpg"
-              alt="Well of Salvation logo"
-              className="w-10 h-10 rounded-full object-cover shadow-lg shadow-primary/40 transition-transform duration-300 group-hover:scale-105"
-            />
-            <span className="hidden lg:inline text-sm font-semibold tracking-wide text-slate-900">Well of Salvation</span>
-          </Link>
-
-          {/* Center: links */}
-          <nav className="hidden md:flex items-center gap-6 flex-1 justify-center">
-            {links.map((link: any) => (
+        {/* The navigation and call-to-action use separate glass pills, as in the design. */}
+        <div className={`pointer-events-auto mx-auto flex w-fit max-w-full items-center justify-center gap-3 ${isHomePage ? 'mt-4 md:mt-4 xl:mt-8 xl:translate-x-[8px] xl:gap-8' : 'mt-4'}`}>
+          <nav className={`hidden md:flex items-center gap-1 rounded-full border px-3 py-2 shadow-[0_10px_28px_rgba(15,23,42,0.22)] backdrop-blur-xl transition-all duration-500 lg:gap-2 ${isHomePage ? 'xl:h-[56px] xl:w-[740px] xl:justify-between xl:rounded-[20px] xl:px-3 xl:py-2' : ''} ${
+            scrolled ? 'border-slate-200/70 bg-white/80' : 'border-white/20 bg-slate-950/35'
+          }`}>
+            {headerLinks.map((link: any) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`group relative px-2 py-2 rounded-md text-sm font-medium transition-all duration-300 ${
+                className={`group relative px-2 py-2 rounded-md text-sm font-medium transition-all duration-300 ${isHomePage ? 'xl:text-[16px]' : ''} ${
                   link.highlight
                     ? 'text-primary hover:text-indigo-600'
                     : isActive(link.path)
-                      ? 'text-slate-900'
-                      : 'text-slate-600 hover:text-slate-900'
+                      ? (scrolled ? 'text-slate-900' : 'text-white')
+                      : (scrolled ? 'text-slate-600 hover:text-slate-900' : 'text-white/90 hover:text-white')
                 }`}
               >
                 {link.label}
@@ -86,21 +84,18 @@ const Navbar: React.FC = () => {
             ))}
           </nav>
 
-          {/* Right: CTA */}
-          <div className="flex items-center gap-3">
-            <Link to="/connect" className="hidden lg:inline-flex items-center justify-center rounded-2xl h-10 px-5 bg-gradient-to-r from-primary via-indigo-500 to-purple-500 text-white text-sm font-bold shadow-lg shadow-primary/30 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_28px_rgba(43,104,238,0.45)]">
-              Join Us
-            </Link>
-            <button
-              type="button"
-              className="md:hidden inline-flex items-center justify-center size-10 rounded-xl border border-slate-200 text-slate-700 hover:text-slate-900 hover:bg-slate-50 transition-colors"
-              aria-label="Toggle navigation menu"
-              aria-expanded={mobileMenuOpen}
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-            >
-              <span className="material-symbols-outlined">{mobileMenuOpen ? 'close' : 'menu'}</span>
-            </button>
-          </div>
+          <Link to="/connect" className={`hidden md:inline-flex h-10 items-center justify-center rounded-full border px-6 text-sm font-bold shadow-[0_10px_28px_rgba(15,23,42,0.16)] backdrop-blur-xl transition-all duration-300 ${isHomePage ? 'xl:h-[44px] xl:w-[124px] xl:rounded-[20px] xl:px-3 xl:text-[16px] xl:font-medium' : ''} ${scrolled ? 'border-slate-200/70 bg-white/80 text-slate-900' : 'border-white/20 bg-slate-950/35 text-white hover:bg-white/20'}`}>
+            Join Us
+          </Link>
+          <button
+            type="button"
+            className={`md:hidden inline-flex items-center justify-center size-11 rounded-full border shadow-lg backdrop-blur-xl transition-colors ${scrolled ? 'border-slate-200 bg-white/80 text-slate-700' : 'border-white/30 bg-slate-950/35 text-white'}`}
+            aria-label="Toggle navigation menu"
+            aria-expanded={mobileMenuOpen}
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+          >
+            <span className="material-symbols-outlined">{mobileMenuOpen ? 'close' : 'menu'}</span>
+          </button>
         </div>
 
         {mobileMenuOpen && (
@@ -119,7 +114,7 @@ const Navbar: React.FC = () => {
           }`}
         >
           <nav className="p-3 flex flex-col">
-            {links.map((link: any) => (
+            {headerLinks.map((link: any) => (
               <Link
                 key={`mobile-${link.path}`}
                 to={link.path}
@@ -175,22 +170,15 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-white/5 py-16 px-6 lg:px-10">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-        <div className="col-span-1 md:col-span-2 flex flex-col gap-6">
-          <div className="flex items-center gap-3">
-            <div className="size-8 bg-primary text-white flex items-center justify-center rounded-lg">
-              <span className="material-symbols-outlined text-xl">church</span>
-            </div>
-            <h2 className="text-[#111318] dark:text-white text-lg font-bold">Well of Salvation Ministries</h2>
-          </div>
-          <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed max-w-md">
-            Spreading hope, healing, and salvation throughout Ghana and the world. 
-            Join our family today and experience spiritual growth and authentic worship.
-          </p>
-          <div className="flex gap-4">
+    <footer className="bg-[#f0f0f0] py-12 px-6 lg:px-10">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-[1.4fr_.8fr_1.2fr] gap-10">
+        <div className="flex flex-col gap-4">
+          <img src="/assets/images/logo.jpg" alt="Well of Salvation Ministries" className="h-12 w-12 rounded-full object-contain" />
+          <h2 className="text-[#111318] text-xl font-extrabold">About WSM</h2>
+          <p className="text-gray-600 text-xs leading-relaxed max-w-xs">Spreading hope, healing, and salvation throughout Ghana and the world. Join our family today and experience spiritual growth and authentic worship.</p>
+          <div className="flex gap-3">
             {(churchData.socialMedia || []).map((s: any) => (
-              <a key={s.platform} href={s.url} target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" aria-label={s.displayText || s.platform}>
+              <a key={s.platform} href={s.url} target="_blank" rel="noreferrer" className="w-7 h-7 rounded-full bg-slate-950 flex items-center justify-center text-white hover:bg-primary transition-all" aria-label={s.displayText || s.platform}>
                 {renderSocialIcon(s.platform)}
               </a>
             ))}
@@ -198,35 +186,35 @@ const Footer: React.FC = () => {
         </div>
 
         <div>
-          <h4 className="font-bold text-sm uppercase tracking-wider text-accent-gold mb-6">Quick Links</h4>
-          <ul className="flex flex-col gap-3">
-            <li><Link to="/services" className="text-gray-600 dark:text-gray-400 text-sm hover:text-primary transition-colors">Service Times</Link></li>
-            <li><Link to="/sermons" className="text-gray-600 dark:text-gray-400 text-sm hover:text-primary transition-colors">Latest Sermons</Link></li>
-            <li><Link to="/services" className="text-gray-600 dark:text-gray-400 text-sm hover:text-primary transition-colors">Programs & Services</Link></li>
-            <li><Link to="/give" className="text-gray-600 dark:text-gray-400 text-sm hover:text-primary transition-colors">Ways to Give</Link></li>
+          <h4 className="font-extrabold text-base text-slate-900 mb-3">Quick links</h4>
+          <ul className="flex flex-col gap-2">
+            <li><Link to="/" className="text-gray-700 text-xs hover:text-primary transition-colors">Home</Link></li>
+            <li><Link to="/about" className="text-gray-700 text-xs hover:text-primary transition-colors">About</Link></li>
+            <li><Link to="/events" className="text-gray-700 text-xs hover:text-primary transition-colors">Events</Link></li>
+            <li><Link to="/give" className="text-gray-700 text-xs hover:text-primary transition-colors">Give</Link></li>
           </ul>
         </div>
 
         <div>
-          <h4 className="font-bold text-sm uppercase tracking-wider text-accent-gold mb-6">Contact Us</h4>
-          <div className="flex flex-col gap-4 text-sm text-gray-600 dark:text-gray-400">
-            <div className="flex gap-3">
-              <span className="material-symbols-outlined text-primary">location_on</span>
-              <span>{rawChurchData.contact?.address || '—'}</span>
-            </div>
-            <div className="flex gap-3">
-              <span className="material-symbols-outlined text-primary">phone</span>
-              <span>{rawChurchData.contact?.phone || rawChurchData.location?.phone || '—'}</span>
-            </div>
-            <div className="flex gap-3">
-              <span className="material-symbols-outlined text-primary">mail</span>
-              <span>{rawChurchData.contact?.email || rawChurchData.location?.email || '—'}</span>
-            </div>
+          <h4 className="font-extrabold text-base text-slate-900 mb-3">Reach Out</h4>
+          <ul className="mb-4 list-disc pl-4 text-xs leading-relaxed text-gray-700">
+            <li>{rawChurchData.contact?.phone || rawChurchData.location?.phone || '0542068078'}</li>
+            <li>{rawChurchData.contact?.email || rawChurchData.location?.email || 'wellofsalvation@gmail.com'}</li>
+            <li>{rawChurchData.contact?.address || rawChurchData.location?.address || 'Abesim, Sunyani, Ghana'}</li>
+          </ul>
+          <form className="flex max-w-sm" onSubmit={(event) => event.preventDefault()}>
+            <label className="sr-only" htmlFor="footer-email">Email address</label>
+            <input id="footer-email" type="email" placeholder="Email Address" className="min-w-0 flex-1 border-0 bg-white px-3 py-3 text-xs outline-none" />
+            <button type="submit" aria-label="Subscribe" className="bg-slate-900 px-4 text-white transition hover:bg-primary"><span className="material-symbols-outlined text-sm">arrow_forward</span></button>
+          </form>
+          <div className="sr-only">
+            <span>{rawChurchData.contact?.phone || rawChurchData.location?.phone}</span>
+            <span>{rawChurchData.contact?.email || rawChurchData.location?.email}</span>
           </div>
         </div>
       </div>
       
-        <div className="max-w-7xl mx-auto border-t border-gray-100 dark:border-white/5 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+        <div className="max-w-7xl mx-auto mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-gray-600">
         <p>© {new Date().getFullYear()} {rawChurchData.church?.name || 'Well of Salvation Ministries'}. All rights reserved.</p>
         <div className="flex gap-6">
           <Link to="/privacy-policy" className="text-gray-500 hover:text-primary transition-colors">Privacy Policy</Link>

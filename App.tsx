@@ -41,6 +41,10 @@ const App: React.FC = () => {
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-of-service" element={<TermsOfService />} />
           <Route path="/login" element={<Login />} />
+          <Route
+            path="*"
+            element={window.location.hash.includes('type=recovery') ? <Login /> : <Navigate to="/" replace />}
+          />
           <Route path="/admin" element={<AdminRoute />}>
             <Route index element={<AdminEvents />} />
             <Route path="dashboard" element={<AdminEvents />} />
