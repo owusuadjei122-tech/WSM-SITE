@@ -18,6 +18,7 @@ import PlanYourVisit from './pages/PlanYourVisit';
 import JoinUs from './pages/JoinUs';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsOfService from './pages/TermsOfService';
+import AdminHomepage from './pages/AdminHomepage';
 
 const App: React.FC = () => {
   return (
@@ -51,6 +52,7 @@ const App: React.FC = () => {
             <Route path="events" element={<AdminEvents />} />
             <Route path="cms" element={<AdminEvents />} />
             <Route path="csm" element={<AdminEvents />} />
+            <Route path="content" element={<AdminHomepage />} />
           </Route>
           <Route path="/admin/events" element={<Navigate to="/admin/dashboard" replace />} />
           <Route path="/admin/cms" element={<Navigate to="/admin/dashboard" replace />} />

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   ALLOWED_EVENT_IMAGE_TYPES,
   createProgram,
@@ -330,6 +331,7 @@ const AdminEvents: React.FC = () => {
     <div className="max-w-7xl mx-auto px-6 py-12 space-y-10">
       <div className="flex items-center justify-between gap-4 flex-wrap">
         <h1 className="text-3xl font-black">Admin — Programs CMS</h1>
+        <Link to="/admin/content" className="rounded-xl border border-slate-300 px-4 py-2 text-sm font-semibold text-indigo-900 hover:bg-indigo-50">Homepage content</Link>
       </div>
 
       {error && <div className="rounded-xl border border-red-200 bg-red-50 text-red-700 p-4 text-sm">{error}</div>}

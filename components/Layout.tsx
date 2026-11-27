@@ -59,14 +59,14 @@ const Navbar: React.FC = () => {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
         {/* The navigation and call-to-action use separate glass pills, as in the design. */}
         <div className={`pointer-events-auto mx-auto flex w-fit max-w-full items-center justify-center gap-3 ${isHomePage ? 'mt-4 md:mt-4 xl:mt-8 xl:translate-x-[8px] xl:gap-8' : 'mt-4'}`}>
-          <nav className={`hidden md:flex items-center gap-1 rounded-full border px-3 py-2 shadow-[0_10px_28px_rgba(15,23,42,0.22)] backdrop-blur-xl transition-all duration-500 lg:gap-2 ${isHomePage ? 'xl:h-[56px] xl:w-[740px] xl:justify-between xl:rounded-[20px] xl:px-3 xl:py-2' : ''} ${
+          <nav className={`hidden md:flex items-center gap-1 rounded-full border px-3 py-2 shadow-[0_10px_28px_rgba(15,23,42,0.22)] backdrop-blur-xl transition-all duration-500 lg:gap-2 ${isHomePage ? 'xl:h-[52px] xl:w-[700px] xl:justify-between xl:rounded-[18px] xl:px-3 xl:py-1.5' : ''} ${
             scrolled ? 'border-slate-200/70 bg-white/80' : 'border-white/20 bg-slate-950/35'
           }`}>
             {headerLinks.map((link: any) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`group relative px-2 py-2 rounded-md text-sm font-medium transition-all duration-300 ${isHomePage ? 'xl:text-[16px]' : ''} ${
+                className={`group relative px-2 py-2 rounded-md text-sm font-medium transition-all duration-300 ${isHomePage ? 'xl:px-1.5 xl:text-[15px]' : ''} ${
                   link.highlight
                     ? 'text-primary hover:text-indigo-600'
                     : isActive(link.path)
@@ -84,7 +84,7 @@ const Navbar: React.FC = () => {
             ))}
           </nav>
 
-          <Link to="/connect" className={`hidden md:inline-flex h-10 items-center justify-center rounded-full border px-6 text-sm font-bold shadow-[0_10px_28px_rgba(15,23,42,0.16)] backdrop-blur-xl transition-all duration-300 ${isHomePage ? 'xl:h-[44px] xl:w-[124px] xl:rounded-[20px] xl:px-3 xl:text-[16px] xl:font-medium' : ''} ${scrolled ? 'border-slate-200/70 bg-white/80 text-slate-900' : 'border-white/20 bg-slate-950/35 text-white hover:bg-white/20'}`}>
+          <Link to="/connect" className={`hidden md:inline-flex h-10 items-center justify-center rounded-full border px-6 text-sm font-bold shadow-[0_10px_28px_rgba(15,23,42,0.16)] backdrop-blur-xl transition-all duration-300 ${isHomePage ? 'xl:h-10 xl:w-[112px] xl:rounded-[18px] xl:px-3 xl:text-[15px] xl:font-medium' : ''} ${scrolled ? 'border-slate-200/70 bg-white/80 text-slate-900' : 'border-white/20 bg-slate-950/35 text-white hover:bg-white/20'}`}>
             Join Us
           </Link>
           <button
